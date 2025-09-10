@@ -44,7 +44,7 @@ var ViewNavigator = function( target, options ) {
 	this.winPhone = (navigator.userAgent.search(regexp) >= 0);
 
 	this.rootElement = $('<div class="' + this.options.CSSNamespace + 'root"></div>');
-	this.header = $('<div class="' + options.CSSNamespace + 'header"></div>');
+	this.header = $('<div class="' + options.CSSNamespace + 'header">Hello testing pull request!</div>');
 	this.content = $('<div class="' + options.CSSNamespace + 'content" id="contentRoot"></div>');
 	this.rootElement.append( this.header );
 	this.rootElement.append( this.content );
